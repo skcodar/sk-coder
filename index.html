@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f6fa" />
+    <meta name="description" content="SK-Coder is your little space to write, run, and explore code." />
+    <title>SK-Coder — Make something good</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="SK-Coder home">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>SK<span class="brand-light">-Coder</span></span>
+        </a>
+
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="main-nav">
+          <a class="nav-item active" href="#home"><span class="nav-icon">⌂</span> Home</a>
+          <a class="nav-item" href="#editor"><span class="nav-icon">▤</span> Playground</a>
+          <a class="nav-item" href="#projects"><span class="nav-icon">◫</span> My projects <span class="nav-count">1</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="tip-card">
+            <span class="tip-spark">✳</span>
+            <p class="tip-title">A little tip</p>
+            <p class="tip-copy">Small steps make great things. Keep building!</p>
+          </div>
+          <button class="profile-button" type="button" aria-label="Account profile">
+            <span class="avatar">S</span>
+            <span class="profile-copy"><strong>SK Coder</strong><small>Free workspace</small></span>
+            <span class="profile-more">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main id="home" class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong>Home</strong></div>
+          <div class="topbar-actions"><span class="online-dot"></span><span class="saved-label">All changes saved</span><button class="help-button" type="button" aria-label="Help">?</button></div>
+        </header>
+
+        <section class="welcome-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR CREATIVE WORKSPACE</div>
+            <h1>Make something <span>good.</span></h1>
+            <p class="welcome-copy">A fresh space for your ideas to become real. Write a little code and see where it takes you.</p>
+          </div>
+          <div class="date-chip"><span class="date-icon">✳</span><span id="today-label">YOUR NEXT IDEA STARTS HERE</span></div>
+        </section>
+
+        <section class="stats-row" aria-label="Workspace overview">
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">YOUR PROJECTS</span><span class="stat-icon lavender">▧</span></div><div class="stat-value">01 <span class="stat-unit">project</span></div><div class="stat-foot"><span class="tiny-dot purple-dot"></span> Your creative journey begins</div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">LINES OF CODE</span><span class="stat-icon mint">⌘</span></div><div class="stat-value" id="line-count">12 <span class="stat-unit">lines</span></div><div class="stat-foot"><span class="tiny-dot green-dot"></span> Every line moves you forward</div></article>
+          <article class="stat-card stat-card-accent"><div class="stat-top"><span class="stat-label">BUILT WITH</span><span class="stat-icon coral">✦</span></div><div class="stack-pills"><span>HTML</span><span>CSS</span><span>JS</span></div><div class="stat-foot">The building blocks of the web</div></article>
+        </section>
+
+        <section id="projects" class="section-heading"><div><div class="eyebrow section-eyebrow"><span class="eyebrow-line"></span> PICK UP WHERE YOU LEFT OFF</div><h2>Your playground</h2></div><button id="reset-button" class="text-button" type="button"><span>↻</span> Reset starter</button></section>
+
+        <section id="editor" class="workspace-card">
+          <div class="project-bar"><div class="project-name"><span class="file-badge">&lt;/&gt;</span><span>hello-world</span><span class="file-status">●</span></div><div class="project-tools"><span class="project-path">/ my-projects / hello-world</span><button class="run-button" id="run-button" type="button"><span class="play-icon">▶</span> Run code <kbd>Ctrl ↵</kbd></button></div></div>
+          <div class="editor-layout">
+            <div class="code-panel">
+              <div class="editor-tabs"><button class="editor-tab active" type="button"><span class="html-icon">5</span> index.html <span class="tab-close">×</span></button><span class="editor-language">HTML</span></div>
+              <div class="code-area"><div class="line-numbers" id="line-numbers" aria-hidden="true"></div><label class="sr-only" for="code-input">Edit your HTML code</label><textarea id="code-input" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="HTML code editor"></textarea></div>
+              <div class="editor-footer"><span><span class="tiny-dot green-dot"></span> Ready to run</span><span>HTML&nbsp;&nbsp; UTF-8</span></div>
+            </div>
+            <div class="preview-panel"><div class="preview-toolbar"><div class="preview-heading"><span class="preview-spark">✳</span> LIVE PREVIEW</div><div class="preview-actions"><span class="preview-screen">▣</span><button id="refresh-button" type="button" aria-label="Refresh preview" title="Refresh preview">↻</button><button id="expand-button" type="button" aria-label="Expand preview" title="Expand preview">⤢</button></div></div><div class="preview-stage"><iframe id="preview-frame" title="Live website preview" sandbox="allow-scripts"></iframe></div><div class="preview-footer"><span><span class="tiny-dot green-dot"></span> localhost:3000</span><span>Preview updates when you run code</span></div></div>
+          </div>
+        </section>
+        <footer class="page-footer"><span>Made for curious minds <span class="heart">♥</span></span><span>Keep creating <span class="footer-star">✳</span></span></footer>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
