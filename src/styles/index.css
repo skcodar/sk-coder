@@ -1,5 +1,6 @@
-@import './global.css';
-@import './layout.css';
-@import './home.css';
-@import './playground.css';
-@import './responsive.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+}
