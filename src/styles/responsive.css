@@ -1,0 +1,176 @@
+@media (min-width:1500px) {
+  .main-content {
+    padding-left: 58px;
+    padding-right: 58px;
+  }
+
+  .editor-layout {
+    min-height: 410px;
+  }
+
+  .code-area,
+  .preview-stage {
+    height: 341px;
+  }
+}
+
+@media (max-width:1000px) {
+  .main-content {
+    padding: 0 25px;
+  }
+
+  .site-header {
+    gap: 24px;
+  }
+
+  .project-path {
+    display: none;
+  }
+
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .code-panel {
+    border-right: 0;
+    border-bottom: 1px solid #ececf2;
+  }
+
+  .code-area,
+  .preview-stage {
+    height: 245px;
+  }
+
+  .editor-layout {
+    min-height: 0;
+  }
+
+  .date-chip {
+    display: none;
+  }
+}
+
+@media (max-width:640px) {
+  .site-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    order: 3;
+    flex: 1 0 100%;
+    gap: 6px;
+  }
+
+  .nav-item {
+    justify-content: center;
+    flex: 1;
+    padding: 0 8px;
+    gap: 6px;
+    font-size: 11px;
+  }
+
+  .nav-count {
+    margin-left: 0;
+  }
+
+  .brand {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .main-content {
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .topbar {
+    height: 48px;
+  }
+
+  .welcome-row {
+    padding: 27px 0 19px;
+  }
+
+  .welcome-row h1 {
+    font-size: 30px;
+  }
+
+  .welcome-copy {
+    max-width: 310px;
+    font-size: 10px;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .stat-card {
+    min-height: 98px;
+    padding: 11px;
+  }
+
+  .stat-card-accent {
+    grid-column: span 2;
+    min-height: 82px;
+  }
+
+  .section-heading {
+    margin-top: 27px;
+  }
+
+  .section-heading h2 {
+    font-size: 17px;
+  }
+
+  .project-bar {
+    padding: 0 9px;
+  }
+
+  .editor-layout {
+    display: block;
+  }
+
+  .code-area,
+  .preview-stage {
+    height: 225px;
+  }
+
+  .preview-stage {
+    padding: 9px;
+  }
+
+  .editor-footer,
+  .preview-footer {
+    font-size: 7px;
+  }
+
+  .topbar-actions {
+    gap: 5px;
+  }
+
+  .saved-label {
+    font-size: 8px;
+  }
+
+  .help-button {
+    margin-left: 5px;
+  }
+
+  .page-footer {
+    font-size: 8px;
+  }
+
+  body.preview-expanded .preview-panel {
+    inset: 10px;
+    z-index: 10;
+  }
+
+  body.preview-expanded .preview-stage {
+    height: calc(100% - 66px);
+  }
+}
