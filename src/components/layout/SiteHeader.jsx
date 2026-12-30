@@ -5,7 +5,7 @@ import { projects } from '../../data/projects';
 const navigationItems = [
   { label: 'Home', to: '/' },
   { label: 'Playground', to: '/playground' },
-  { label: 'My projects', to: '/projects', count: projects.length },
+  { label: 'My projects', to: '/projects'},
 ];
 
 export default function SiteHeader() {
